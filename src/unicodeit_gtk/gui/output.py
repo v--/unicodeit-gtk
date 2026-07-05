@@ -19,4 +19,3 @@ class UnicodeItOutput(Gtk.Label):
         else:
             super().set_text('(La)TeX code will be rendered here')
             self.add_css_class('placeholder')
-

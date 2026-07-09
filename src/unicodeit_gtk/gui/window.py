@@ -6,7 +6,7 @@ from .output import UnicodeItOutput
 
 
 class UnicodeItWindow(Adw.ApplicationWindow):
-    toolbar: Adw.ToolbarView  # type: ignore
+    toolbar: Adw.ToolbarView
     header: Adw.HeaderBar
     input_widget: UnicodeItInput
     output_widget: UnicodeItOutput
@@ -18,7 +18,7 @@ class UnicodeItWindow(Adw.ApplicationWindow):
             height_request=-1,  # Force minimal height
         )
 
-        self.toolbar = Adw.ToolbarView()  # type: ignore
+        self.toolbar = Adw.ToolbarView()
         self.set_content(self.toolbar)
 
         self.header = Adw.HeaderBar()

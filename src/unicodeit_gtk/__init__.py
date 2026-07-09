@@ -1,10 +1,9 @@
-# ruff: file-ignore[non-empty-init-module, module-import-not-at-top-of-file]
-import gi
-
-
-gi.require_version('Gtk', '4.0')
-gi.require_version('Adw', '1')
-
+__lazy_modules__ = [
+    'unicodeit_gtk.gui'
+    'unicodeit_gtk.one_shot_entry_point'
+    'unicodeit_gtk.server_entry_point',
+    'unicodeit_gtk.virtual_input',
+]
 
 from .gui import UnicodeItApp
 from .one_shot_entry_point import one_shot_entry_point

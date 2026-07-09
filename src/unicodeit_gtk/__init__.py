@@ -1,11 +1,9 @@
 __lazy_modules__ = [
     'unicodeit_gtk.gui'
-    'unicodeit_gtk.one_shot_entry_point'
-    'unicodeit_gtk.server_entry_point',
-    'unicodeit_gtk.virtual_input',
+    'unicodeit_gtk.client'
+    'unicodeit_gtk.server',
 ]
 
+from .client import client_cli
 from .gui import UnicodeItApp
-from .one_shot_entry_point import one_shot_entry_point
-from .server_entry_point import server_entry_point
-from .virtual_input import type_virtually
+from .server import server_cli

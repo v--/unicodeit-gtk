@@ -284,26 +284,6 @@ version = "0.15.post8"
 source = { git = "https://github.com/v--/ruff-config-ivasilev.git?rev=v0.15.post8#07e6fc03edd387deef6cb9fcc36455bc288ee7a3" }
 
 [[package]]
-name = "setproctitle"
-version = "1.3.0"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/39/c8/d97b2903e728672e810b528ac144e996d7e116eb63cb7d2f9d66301b4905/setproctitle-1.3.0.tar.gz", hash = "sha256:ff0facafbe4e4e3b336814ffee99e41b4d6065f512cf5616e0a1bf689aca2af6", size = 26778, upload-time = "2022-07-26T23:19:26.666Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/b0/b3/0df665f13cd5477e134a2d0ce43d5ee5c1d8bc1fb07d7655e1fe3a1c7b95/setproctitle-1.3.0-cp310-cp310-macosx_10_9_universal2.whl", hash = "sha256:20cd3763b7140fb5305a2c3d685904ff87ab67b1ae3eae5991cae0e9dec1fc85", size = 16579, upload-time = "2022-07-26T23:17:29.685Z" },
-    { url = "https://files.pythonhosted.org/packages/44/86/9b11220598d89205f509b29093f72db47e240c51ca13380366eee755fa8c/setproctitle-1.3.0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:cc6720c7f074ed742df44c2da9e7fb38fc831476ba5ade4bdde0d38f243539f7", size = 11045, upload-time = "2022-07-26T23:17:32.072Z" },
-    { url = "https://files.pythonhosted.org/packages/e6/5a/5ecf97fe50b16c45f77dbd998a0ab00b7b48b4318546d39f0b43a7965ffc/setproctitle-1.3.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:7f8ad35d1c862230990375805a44aa70879ed74af846377e5170a0577a140ee2", size = 31040, upload-time = "2022-07-26T23:17:34.324Z" },
-    { url = "https://files.pythonhosted.org/packages/2a/23/310e07e69178a4c2e061771077a07dcae401113e58d1daca9a23dfcab866/setproctitle-1.3.0-cp310-cp310-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:2873bbcb4f58bdc49c8d21f8ac017233b13c63ad7652925b196c578e0433f2dc", size = 32385, upload-time = "2022-07-26T23:17:36.578Z" },
-    { url = "https://files.pythonhosted.org/packages/af/43/7587503f48872a654389df63c9ddeb23381994420baab09b9e06b12bae7b/setproctitle-1.3.0-cp310-cp310-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:603a9be8f288795e47a19ba80ed2b344af7aa7873a00d4a307d55c193005cb01", size = 29503, upload-time = "2022-07-26T23:17:39.848Z" },
-    { url = "https://files.pythonhosted.org/packages/9c/43/fc59ccbe3cd08507ab0e4a9aba3b4e98a2fd908228eed5af1eaa8fbcad22/setproctitle-1.3.0-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:ed6378e9640879f7ea058f90a484d2e457f3eb0be95e260d292f3e3381d16d63", size = 30540, upload-time = "2022-07-26T23:17:41.693Z" },
-    { url = "https://files.pythonhosted.org/packages/ff/fe/b8ead3173e1eecebf36633ae59e625d8f2e156cfe981c984a74e5fdc2ba6/setproctitle-1.3.0-cp310-cp310-musllinux_1_1_aarch64.whl", hash = "sha256:df974b2353e28171dce86f50c1b3b86a3b25017868d613aba4f7249decc3d631", size = 38352, upload-time = "2022-07-26T23:17:43.744Z" },
-    { url = "https://files.pythonhosted.org/packages/25/fd/d253098fa126dc8a9fdd1e0960dc9fb2f3c6a42dafe9cc223db1c07faf9b/setproctitle-1.3.0-cp310-cp310-musllinux_1_1_i686.whl", hash = "sha256:9be941760377ba6588e31f0f08885353333e776497073419e716b53989c17df5", size = 36783, upload-time = "2022-07-26T23:17:45.892Z" },
-    { url = "https://files.pythonhosted.org/packages/42/06/74fde01f777eb83f707555c6a2866cf00bff6c49e8774b532042c86aa8b8/setproctitle-1.3.0-cp310-cp310-musllinux_1_1_ppc64le.whl", hash = "sha256:d6432875eb5b9bc38f296502293c27a2a44a00cf3b8ff41240786ada18190935", size = 39655, upload-time = "2022-07-26T23:17:47.878Z" },
-    { url = "https://files.pythonhosted.org/packages/ad/42/1db547f0c325e3d0a7e64668280cc7f4a9c87874bc28a487c5132fb91be8/setproctitle-1.3.0-cp310-cp310-musllinux_1_1_x86_64.whl", hash = "sha256:cfa23372e67a4b8fed4a457425019396b6d2105ef08ca2ec6a5ea526132890fa", size = 38015, upload-time = "2022-07-26T23:17:49.88Z" },
-    { url = "https://files.pythonhosted.org/packages/66/cd/de5343099634dc12fdd43903a9f82d2d37f364f3738790d2c9aaf0c61942/setproctitle-1.3.0-cp310-cp310-win32.whl", hash = "sha256:bd01a405c4067627adc108bce3dcd52df63acd25a5d05fe4a57da028e0dbf9f1", size = 10802, upload-time = "2022-07-26T23:17:51.63Z" },
-    { url = "https://files.pythonhosted.org/packages/7e/a6/948cdd82a28104b9039a99b92c43d58e7221ab978fc6ec5edb5346b6ad4e/setproctitle-1.3.0-cp310-cp310-win_amd64.whl", hash = "sha256:8e096189c01027582754399c1b44ddc3e85c541687424f34ec5f40c962d4fc70", size = 11548, upload-time = "2022-07-26T23:17:53.372Z" },
-]
-
-[[package]]
 name = "tomli"
 version = "2.4.0"
 source = { registry = "https://pypi.org/simple" }
@@ -378,7 +358,7 @@ version = "1.3.8"
 source = { editable = "." }
 dependencies = [
     { name = "pygobject" },
-    { name = "setproctitle" },
+    { name = "typing-extensions", marker = "python_full_version < '3.12'" },
     { name = "unicodeit" },
 ]
 
@@ -393,7 +373,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "pygobject", specifier = ">=3.56" },
-    { name = "setproctitle", specifier = ">=1.3" },
+    { name = "typing-extensions", marker = "python_full_version < '3.12'", specifier = ">=4.5.0" },
     { name = "unicodeit", specifier = ">=0.7.5" },
 ]
 

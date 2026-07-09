@@ -1,5 +1,13 @@
+import sys
+
+
+if sys.version_info < (3, 12):
+    from typing_extensions import override
+else:
+    from typing import override
+
 import unicodeit
-from gi.repository import Adw, GObject, Gtk
+from gi.repository import Adw, Gio, GObject, Gtk
 
 from .input import UnicodeItInput
 from .output import UnicodeItOutput
@@ -36,7 +44,9 @@ class UnicodeItWindow(Adw.ApplicationWindow):
         self.input_widget.connect('activate', self.on_enter)
         self.content.attach(self.input_widget, column=0, row=1, width=1, height=1)
 
-        self.activate()
+        minimize_action = Gio.SimpleAction(name='minimize')
+        minimize_action.connect('activate', self.on_minimize)
+        self.add_action(minimize_action)
 
     def get_rendered_text(self) -> str:
         return unicodeit.replace(self.input_widget.get_text())
@@ -53,6 +63,11 @@ class UnicodeItWindow(Adw.ApplicationWindow):
         self.set_visible(False)
         self.input_widget.reset_text()
 
+    def on_minimize(self, action: Gio.Action, parameter: None) -> None:
+        self.emit('cancel')
+        self.minimize()
+
+    @override
     def activate(self) -> bool:
         self.present()
         return True
@@ -64,4 +79,13 @@ GObject.signal_new(
     0,
     GObject.TYPE_NONE,
     [GObject.TYPE_STRING],
+)
+
+
+GObject.signal_new(
+    'cancel',
+    UnicodeItWindow,
+    0,
+    GObject.TYPE_NONE,
+    [],
 )

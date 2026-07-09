@@ -2,7 +2,7 @@
 
 [![AUR Package](https://img.shields.io/aur/version/unicodeit-gtk)](https://aur.archlinux.org/packages/unicodeit-gtk)
 
-This is a GTK IME popup for entering symbols via (La)TeX - a simple wrapper around the [unicodeit Python library](https://github.com/svenkreiss/unicodeit).
+This is a GTK input helper for entering symbols via (La)TeX - a simple wrapper around the [unicodeit Python library](https://github.com/svenkreiss/unicodeit).
 
 ![Basic screenshot](./screenshots/basic.png)
 
@@ -16,28 +16,34 @@ A benefit of using GTK is that emoji can be entered via "Ctrl+.":
 
 ## Usage
 
-The project provides a `unicodeit-gtk` executable, which launches the popup window seen on the screenshots above.
+Simulating input methods is a subtle task, as can be seen in the code of [wtype](https://github.com/atx/wtype). This project provides a `unicodeit-gtk-server`, which launches a GTK application with a hidden window, and a `unicodeit-gtk-activate` executable, which activates the window through [D-Bus](https://www.freedesktop.org/wiki/Software/dbus/). The latter is meant to be bound to a key shortcut, as in
+
+    unicodeit-gtk-activate | wtype -
+
+> [!NOTE]
+> Previous versions of this tool were built differently, but I found that this particular method works very reliably for me.
+
+Once the popup is launched, usage is obvious:
 
 * `Escape` hides the window.
-* `Enter` inputs the corresponding Unicode characters via [wtype](https://github.com/atx/wtype)
-
-Since starting a GTK application is not instantaneous, an alternative is provided by another command --- `unicodeit-gtk-server`. Once started, the server will listen to SIGUSR1 and then a window will pop up. This can be useful when the following command is bound to a keyboard shortcut:
-
-    pkill -SIGUSR1 unicodeit-gtk
+* `Enter` pipes the corresponding characters to the stdout of `unicodeit-gtk-activate`.
 
 ## Installation
 
-An easy way to install both executables for the current user is via [`uv`](https://docs.astral.sh/uv/):
+An easy way to install the two executables (`unicodeit-gtk-{server,activate}`) for the current user is via [`pipx`](https://pipx.pypa.io):
+
+    pipx install git+https://github.com/v--/unicodeit-gtk
+
+An alternative is to use [`uv`](https://docs.astral.sh/uv/):
 
     uv tool install unicodeit-gtk --from git+https://github.com/v--/unicodeit-gtk
 
-Other tools like [`pipx`](https://pipx.pypa.io/) can also be used - simply run the following from the cloned repository:
-
-    uv sync
-    uv build --wheel
-    pipx install --include-deps dist/*.whl
-
 The hard prerequisites are a supported version of Python and GTK4.
 
+To shave a hundred-or-so milliseconds from every invocation of `unicodeit-gtk-activate`, this project also provides a native counterpart. It can be installed to `$dest/bin` via [Meson](https://mesonbuild.com/):
+
+    meson setup builddir --prefix=$dest
+    meson install -C builddir
+
 > [!TIP]
-> An [AUR package](https://aur.archlinux.org/packages/unicodeit-gtk) is available for reference, as well as a [GitHub Action](.github/workflows/lint.yml). If you are packaging this for some other package manager, consider using PEP-517 tools as shown in [this PKGBUILD file](https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=unicodeit-gtk).
+> An [AUR package](https://aur.archlinux.org/packages/unicodeit-gtk) is available for reference. If you are packaging this for some other package manager, consider using PEP-517 tools as shown in [this PKGBUILD file](https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=unicodeit-gtk).

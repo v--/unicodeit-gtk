@@ -1,6 +1,6 @@
 __lazy_modules__ = [
-    'unicodeit_gtk.gui'
-    'unicodeit_gtk.client'
+    'unicodeit_gtk.gui',
+    'unicodeit_gtk.client',
     'unicodeit_gtk.server',
 ]
 

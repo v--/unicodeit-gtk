@@ -360,8 +360,8 @@ wheels = [
 
 [[package]]
 name = "ruff-config-ivasilev"
-version = "0.17.post1"
-source = { git = "https://github.com/v--/ruff-config-ivasilev.git?rev=v0.17.post1#706a7c689739e1509832d086f407b6a63179627e" }
+version = "0.17.post3"
+source = { git = "https://github.com/v--/ruff-config-ivasilev.git?rev=v0.17.post3#1aad43f67fcd2262ec9a4d4c9d39263af93f60e9" }
 
 [[package]]
 name = "tomli"
@@ -495,5 +495,5 @@ dev = [
     { name = "mypy", specifier = ">=2" },
     { name = "pygobject-stubs", specifier = ">=2.17" },
     { name = "ruff", specifier = ">=0.17.7" },
-    { name = "ruff-config-ivasilev", git = "https://github.com/v--/ruff-config-ivasilev.git?rev=v0.17.post1" },
+    { name = "ruff-config-ivasilev", git = "https://github.com/v--/ruff-config-ivasilev.git?rev=v0.17.post3" },
 ]

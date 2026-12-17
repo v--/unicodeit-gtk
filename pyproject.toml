@@ -43,7 +43,7 @@ dev = [
   "mypy (>=2)",
   "pygobject-stubs (>=2.17)",
   "ruff (>=0.17.7)",
-  "ruff-config-ivasilev @ git+https://github.com/v--/ruff-config-ivasilev.git@v0.17.post1",
+  "ruff-config-ivasilev @ git+https://github.com/v--/ruff-config-ivasilev.git@v0.17.post3",
 ]
 
 [build-system]
